@@ -83,7 +83,7 @@ Dependencies complete: Phase 02 Approved (Database and backend foundation, Junio
 - Explain non-obvious choices: the developer is learning.
 
 ## Git
-Branch `phase/03-auth-api-and-tenant`; small conventional commits; do not push to main or merge. Open or draft a pull request only when asked.
+Branch `phase/03-auth-api-and-tenant`; small conventional commits; start from the latest `dev`; do not push to `main` or `dev`, or merge. Open or draft a pull request into `dev` only when asked.
 
 ## Finish
 Write `docs/handoffs/PHASE_03.md`, then report: Completed / Files changed / Tests run and results / Not verified / Contract or database changes / Known issues and blockers / Handoff notes for Phase 04 (Junior 1); Phase 05 (Junior 2).

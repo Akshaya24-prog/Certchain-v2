@@ -76,7 +76,7 @@ Dependencies complete: Phase 05 Approved (Events, templates and render contract,
 - Explain non-obvious choices: the developer is learning.
 
 ## Git
-Branch `phase/07-ingestion-and-validation-engine`; small conventional commits; do not push to main or merge. Open or draft a pull request only when asked.
+Branch `phase/07-ingestion-and-validation-engine`; small conventional commits; start from the latest `dev`; do not push to `main` or `dev`, or merge. Open or draft a pull request into `dev` only when asked.
 
 ## Finish
 Write `docs/handoffs/PHASE_07.md`, then report: Completed / Files changed / Tests run and results / Not verified / Contract or database changes / Known issues and blockers / Handoff notes for Phase 08 (Junior 1); Phase 09 (Junior 2).

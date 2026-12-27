@@ -68,7 +68,7 @@ Dependencies complete: Phase 06 Approved (Event and template editor, Junior 1), 
 - Explain non-obvious choices: the developer is learning.
 
 ## Git
-Branch `phase/08-import-and-approval-ui`; small conventional commits; do not push to main or merge. Open or draft a pull request only when asked.
+Branch `phase/08-import-and-approval-ui`; small conventional commits; start from the latest `dev`; do not push to `main` or `dev`, or merge. Open or draft a pull request into `dev` only when asked.
 
 ## Finish
 Write `docs/handoffs/PHASE_08.md`, then report: Completed / Files changed / Tests run and results / Not verified / Contract or database changes / Known issues and blockers / Handoff notes for Phase 10 (Junior 1).

@@ -88,7 +88,7 @@ Dependencies complete: Phase 07 Approved (Ingestion and validation engine, Junio
 - Explain non-obvious choices: the developer is learning.
 
 ## Git
-Branch `phase/09-generation-engine-and-certificate`; small conventional commits; do not push to main or merge. Open or draft a pull request only when asked.
+Branch `phase/09-generation-engine-and-certificate`; small conventional commits; start from the latest `dev`; do not push to `main` or `dev`, or merge. Open or draft a pull request into `dev` only when asked.
 
 ## Finish
 Write `docs/handoffs/PHASE_09.md`, then report: Completed / Files changed / Tests run and results / Not verified / Contract or database changes / Known issues and blockers / Handoff notes for Phase 10 (Junior 1); Phase 11 (Junior 2); Phase 13 (Junior 2).

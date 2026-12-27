@@ -24,3 +24,17 @@ def test_valid_layout():
 def test_invalid_layout(fields):
     with pytest.raises(ValidationError):
         Layout.model_validate({"fields": fields})
+
+
+def test_api_examples_layout():
+    """The layout shown in docs/plan/03_DATABASE_AND_API/API_EXAMPLES.md."""
+    Layout.model_validate(
+        {
+            "schema_version": 1,
+            "fields": [
+                {"key": "recipient_name", "x": 15, "y": 40, "width": 70, "height": 10,
+                 "font_size": 6},
+                {"key": "qr_code", "x": 84, "y": 78, "width": 9, "height": 13},
+            ],
+        }
+    )

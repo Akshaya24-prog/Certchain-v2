@@ -52,7 +52,7 @@ J1 builds on fake data while the backend is unfinished, and connects each part o
 Left out for January: Phase 13 (AI summaries), e-mail, webhooks, reissue, bulk export.
 
 ## Rules
-Branch per phase, pull request, green CI, one review. Never commit `.env`.
+Branch from `dev` for each phase, pull request into `dev`, green CI, one review. `main` holds only the working product. Never commit `.env`.
 Phase done: write `docs/handoffs/PHASE_XX.md` and post the PR link in the group.
 Phase reading links: the "Learn first" section of each phase file, and `docs/plan/09_PROJECT_SETUP/OFFICIAL_RESOURCES.md`.
 

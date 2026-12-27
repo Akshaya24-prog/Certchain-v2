@@ -80,7 +80,7 @@ Dependencies complete: Phase 00 Approved (Setup and contracts, Junior 2). Verify
 - Explain non-obvious choices: the developer is learning.
 
 ## Git
-Branch `phase/02-database-and-backend-foundation`; small conventional commits; do not push to main or merge. Open or draft a pull request only when asked.
+Branch `phase/02-database-and-backend-foundation`; small conventional commits; start from the latest `dev`; do not push to `main` or `dev`, or merge. Open or draft a pull request into `dev` only when asked.
 
 ## Finish
 Write `docs/handoffs/PHASE_02.md`, then report: Completed / Files changed / Tests run and results / Not verified / Contract or database changes / Known issues and blockers / Handoff notes for Phase 03 (Junior 2).

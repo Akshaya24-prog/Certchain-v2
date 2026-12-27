@@ -35,3 +35,21 @@ The database test needs a temporary `spike_test` role. The sign-in test needs a 
 
 ## Left
 - Confirm the project runs on Junior 1's laptop.
+
+## Decisions
+The decision log (`docs/plan/04_MASTER_EXECUTION_PLAN/MASTER_TASK_TRACKER.md`) is still waiting for senior review.
+The database login experiment, needed for D2, passed.
+
+## API contracts
+`apps/api/certchain/schemas.py` is unchanged.
+
+## Database changes
+None. No migration was added or edited.
+
+## Known limitations
+- One PDF run peaked at 641 MiB (usual 144-148 MiB). Measure again before choosing the server size.
+
+## Instructions for the next phases
+- Phase 01 (Junior 1): take the latest `dev`, follow the README, and confirm it runs on your laptop.
+- Phase 02 (Junior 2): branch from the latest `dev`. Ask the senior before `supabase db push`.
+

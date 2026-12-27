@@ -10,3 +10,4 @@ __pycache__/
 .ruff_cache/
 supabase/.branches/
 supabase/.temp/
+experiments/pdf/output/
