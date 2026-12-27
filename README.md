@@ -18,6 +18,10 @@ Issue and verify event certificates. `apps/web` (Next.js), `apps/api` (FastAPI),
 | Claude Code or Antigravity | https://docs.claude.com/en/docs/claude-code/overview , https://antigravity.google |
 
 ## Run it
+Start from `dev`, not `main`:
+
+    git switch dev && git pull
+
     supabase start                  # local database, needs Docker
     supabase db reset               # applies supabase/migrations
 
@@ -26,22 +30,23 @@ Issue and verify event certificates. `apps/web` (Next.js), `apps/api` (FastAPI),
 
     cd apps/web && cp .env.example .env.local && pnpm install && pnpm dev   # http://localhost:3000
 
+Windows: run these in Git Bash. If `uvicorn.exe` is blocked, use `uv run python -m uvicorn certchain.main:app --reload`. If pnpm 9 reports "packages field missing", use `npx pnpm@10`.
+
 ## Already in this repo
 - Database tables, security rules, storage buckets and an isolation test
 - API with a health check, request/response models, smoke test
 - Empty Next.js app with TypeScript and Tailwind
 - CI: API tests, database test, web build, secret scan
 
-## Still to do in week 1
-- **Both (Phase 00):** run everything above on both laptops, then the three spikes in `docs/plan/06_JUNIOR_2/phases/PHASE_00.md`.
-- **J1 (Phase 01):** build the shell, components and `apiFetch`.
-- **J2 (Phase 02):** check the migrations on Supabase, then add database connection, error format and request ids.
+## Now (week 1, ends Jan 1)
+- **J1:** confirm the project runs on your laptop, then Phase 01 (shell, components, `apiFetch`).
+- **J2:** Phase 02 (database and backend foundation).
 
 ## Schedule
 | Dates | J1 | J2 |
 |---|---|---|
 | Dec 25-27 | 00 | 00 |
-| Dec 28 - Jan 3 | 01 | 02 |
+| Dec 28 - Jan 1 | 01 | 02 |
 | Jan 4-10 | 04 | 03, 05 |
 | Jan 11-17 | 06 | 07 |
 | Jan 18-24 | 08, 10 | 09 |
@@ -68,5 +73,3 @@ Phase reading links: the "Learn first" section of each phase file, and `docs/pla
 | Python | 3.12.10 |
 | Docker | 29.10.2 |
 | Supabase CLI | 3.7.0 |
-
-Windows notes: if `uvicorn.exe` is blocked, run `uv run python -m uvicorn certchain.main:app --reload`. If pnpm 9 reports "packages field missing", use `npx pnpm@10`.
