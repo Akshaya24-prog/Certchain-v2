@@ -55,3 +55,18 @@ Left out for January: Phase 13 (AI summaries), e-mail, webhooks, reissue, bulk e
 Branch per phase, pull request, green CI, one review. Never commit `.env`.
 Phase done: write `docs/handoffs/PHASE_XX.md` and post the PR link in the group.
 Phase reading links: the "Learn first" section of each phase file, and `docs/plan/09_PROJECT_SETUP/OFFICIAL_RESOURCES.md`.
+
+
+## Tested versions (Phase 00, Windows 11)
+
+| Tool | Version |
+|---|---|
+| Git | 2.53.0 |
+| Node.js | 24.16.0 (CI uses 22) |
+| pnpm | 10.28.0 |
+| uv | 0.11.8 |
+| Python | 3.12.10 |
+| Docker | 29.10.2 |
+| Supabase CLI | 3.7.0 |
+
+Windows notes: if `uvicorn.exe` is blocked, run `uv run python -m uvicorn certchain.main:app --reload`. If pnpm 9 reports "packages field missing", use `npx pnpm@10`.
