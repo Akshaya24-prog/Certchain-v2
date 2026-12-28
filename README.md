@@ -38,9 +38,17 @@ Windows: run these in Git Bash. If `uvicorn.exe` is blocked, use `uv run python 
 - Empty Next.js app with TypeScript and Tailwind
 - CI: API tests, database test, web build, secret scan
 
-## Now (week 1, ends Jan 1)
-- **J1:** confirm the project runs on your laptop, then Phase 01 (shell, components, `apiFetch`).
-- **J2:** Phase 02 (database and backend foundation).
+## Progress
+Date = the day the pull request was merged into `dev`.
+
+| Phase | Who | Status | Completed | PR |
+|---|---|---|---|---|
+| 00 Setup and three experiments | J2 | Done | Dec 27 | #1, #2 |
+| 00 Setup check on second laptop | J1 | Done | Dec 29 | #3 |
+| 01 Frontend foundation | J1 | In progress, due Jan 1 | - | - |
+| 02 Database and backend foundation | J2 | In progress, due Jan 1 | - | - |
+
+Still open: senior review of the decision log (`docs/plan/04_MASTER_EXECUTION_PLAN/MASTER_TASK_TRACKER.md`).
 
 ## Schedule
 | Dates | J1 | J2 |
