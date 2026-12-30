@@ -1,11 +1,12 @@
 import logging
-import uuid
 from typing import Any
 
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from starlette.exceptions import HTTPException as StarletteHTTPException
 from starlette.requests import Request
+
+from certchain.logging import get_request_id
 
 logger = logging.getLogger(__name__)
 
@@ -38,12 +39,7 @@ class ApiError(Exception):
 
 
 def _request_id(request: Request) -> str:
-    request_id = getattr(request.state, "request_id", None)
-    if not request_id:
-        request_id = request.headers.get("x-request-id")
-    if not request_id:
-        request_id = f"req_{uuid.uuid4().hex}"
-    return str(request_id)
+    return get_request_id(request)
 
 
 def _response(

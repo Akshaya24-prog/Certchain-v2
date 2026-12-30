@@ -9,6 +9,7 @@ from certchain.errors import (
     request_validation_handler,
     unhandled_exception_handler,
 )
+from certchain.logging import RequestLoggingMiddleware
 
 app = FastAPI(title="CertChain API")
 
@@ -16,6 +17,7 @@ app.add_exception_handler(ApiError, api_error_handler)
 app.add_exception_handler(RequestValidationError, request_validation_handler)
 app.add_exception_handler(StarletteHTTPException, http_exception_handler)
 app.add_exception_handler(Exception, unhandled_exception_handler)
+app.add_middleware(RequestLoggingMiddleware)
 
 
 @app.get("/healthz")
