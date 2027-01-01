@@ -52,7 +52,7 @@ def test_tenant_tx_isolates_two_orgs():
         await db.close_pool()
         try:
             await asyncio.wait_for(db.create_pool(), timeout=2.0)
-        except Exception as exc:
+        except Exception as exc:  # noqa: BLE001
             return exc
 
         org_a = uuid.uuid4()
