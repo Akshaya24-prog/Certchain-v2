@@ -1,14 +1,14 @@
 # Master task tracker
 Statuses: Not Started, In Progress, Blocked, Under Review, Approved, Completed. "Approved" = reviewed and merged, so the next phase may start. "Completed" = also verified on staging.
 
-**Now:** Phase 00, Junior 2 (with Junior 1). **Next:** Phase 01, Junior 1.
+**Now:** Phase 01 (Junior 1) and Phase 02 (Junior 2). **Next:** Phase 04 (Junior 1) and Phase 03 (Junior 2).
 Update these two lines with every status change.
 
 | Phase | Owner | Status | Dependencies | Deliverable | Acceptance (first criterion) |
 |---|---|---|---|---|---|
-| [00 Setup and contracts](../06_JUNIOR_2/phases/PHASE_00.md) | Junior 2 | Not Started | - | Repository with CI green | A fresh clone follows README and runs tests |
-| [01 Frontend foundation](../05_JUNIOR_1/phases/PHASE_01.md) | Junior 1 | Not Started | 00 | Running app shell | npm run build passes |
-| [02 Database and backend foundation](../06_JUNIOR_2/phases/PHASE_02.md) | Junior 2 | Not Started | 00 | Migrations apply from empty | supabase db reset succeeds |
+| [00 Setup and contracts](../06_JUNIOR_2/phases/PHASE_00.md) | Junior 2 | Approved (Dec 29) | - | Repository with CI green | A fresh clone follows README and runs tests |
+| [01 Frontend foundation](../05_JUNIOR_1/phases/PHASE_01.md) | Junior 1 | In Progress | 00 | Running app shell | npm run build passes |
+| [02 Database and backend foundation](../06_JUNIOR_2/phases/PHASE_02.md) | Junior 2 | In Progress | 00 | Migrations apply from empty | supabase db reset succeeds |
 | [03 Auth API and tenant security](../06_JUNIOR_2/phases/PHASE_03.md) | Junior 2 | Not Started | 02 | Auth dependency reused by all later routes | wrong org id gives 403 or 404 without leaking existence |
 | [04 Sign-in and organisation UI](../05_JUNIOR_1/phases/PHASE_04.md) | Junior 1 | Not Started | 01, 03 | Working account and organisation flows on the dev stack | New user reaches an empty events page |
 | [05 Events, templates and render contract](../06_JUNIOR_2/phases/PHASE_05.md) | Junior 2 | Not Started | 03 | Endpoints below | A version can never be updated |

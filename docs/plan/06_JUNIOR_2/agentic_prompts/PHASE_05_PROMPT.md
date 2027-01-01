@@ -78,7 +78,7 @@ Dependencies complete: Phase 03 Approved (Auth API and tenant security, Junior 2
 - Explain non-obvious choices: the developer is learning.
 
 ## Git
-Branch `phase/05-events-templates-and-render`; small conventional commits; do not push to main or merge. Open or draft a pull request only when asked.
+Branch `phase/05-events-templates-and-render`; small conventional commits; start from the latest `dev`; do not push to `main` or `dev`, or merge. Open or draft a pull request into `dev` only when asked.
 
 ## Finish
 Write `docs/handoffs/PHASE_05.md`, then report: Completed / Files changed / Tests run and results / Not verified / Contract or database changes / Known issues and blockers / Handoff notes for Phase 06 (Junior 1); Phase 07 (Junior 2).

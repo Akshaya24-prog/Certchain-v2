@@ -78,7 +78,7 @@ Dependencies complete: Phase 09 Approved (Generation engine and certificate life
 - Explain non-obvious choices: the developer is learning.
 
 ## Git
-Branch `phase/11-verification-webhooks-e-mail`; small conventional commits; do not push to main or merge. Open or draft a pull request only when asked.
+Branch `phase/11-verification-webhooks-e-mail`; small conventional commits; start from the latest `dev`; do not push to `main` or `dev`, or merge. Open or draft a pull request into `dev` only when asked.
 
 ## Finish
 Write `docs/handoffs/PHASE_11.md`, then report: Completed / Files changed / Tests run and results / Not verified / Contract or database changes / Known issues and blockers / Handoff notes for Phase 12 (Junior 1); Phase 14 (Junior 1).

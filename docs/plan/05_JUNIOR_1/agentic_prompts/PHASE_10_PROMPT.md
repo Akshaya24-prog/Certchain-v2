@@ -69,7 +69,7 @@ Dependencies complete: Phase 08 Approved (Import and approval UI, Junior 1), Pha
 - Explain non-obvious choices: the developer is learning.
 
 ## Git
-Branch `phase/10-generation-dashboard-and-history`; small conventional commits; do not push to main or merge. Open or draft a pull request only when asked.
+Branch `phase/10-generation-dashboard-and-history`; small conventional commits; start from the latest `dev`; do not push to `main` or `dev`, or merge. Open or draft a pull request into `dev` only when asked.
 
 ## Finish
 Write `docs/handoffs/PHASE_10.md`, then report: Completed / Files changed / Tests run and results / Not verified / Contract or database changes / Known issues and blockers / Handoff notes for Phase 12 (Junior 1); Phase 14 (Junior 1).
